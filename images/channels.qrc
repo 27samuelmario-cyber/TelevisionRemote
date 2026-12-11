@@ -1,0 +1,10 @@
+<RCC>
+  <qresource prefix="/images">
+    <file alias="Screen off">Screenshot 2026-11-30 at 3.07.29 AM.png</file>
+    <file alias="DISCOVERY">Screenshot 2026-11-30 at 3.05.10 AM.png</file>
+    <file alias="ESPN">Screenshot 2026-11-30 at 3.04.59 AM.png</file>
+    <file alias="CNN">Screenshot 2026-11-30 at 3.04.50 AM.png</file>
+    <file alias="AMC">Screenshot 2026-11-30 at 3.04.40 AM.png</file>
+    <file alias="OXYGEN">Screenshot 2026-11-30 at 3.04.23 AM.png</file>
+  </qresource>
+</RCC>
